@@ -216,7 +216,7 @@ local Fonts = {
 local FontOrder = { "Inter", "Builder Sans", "Roboto", "Montserrat", "Source Sans Pro", "Ubuntu", "Nunito", "Arimo" }
 local WeightOrder = { "Regular", "Medium", "SemiBold", "Bold" }
 
-local Current = table.clone(Themes["Sakura Drift"])
+local Current = table.clone(Themes["Monochrome"])
 local Casing = "Normal"
 local FontFamily = INTER
 local NoAssets = false
